@@ -1,0 +1,19 @@
+
+# Wazuh security data
+wazuh_alerts.json
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
